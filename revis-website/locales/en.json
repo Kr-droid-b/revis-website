@@ -1,0 +1,196 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "maintenance": "Contracts",
+    "contact": "Contact",
+    "shop": "Shop"
+  },
+  "hero": {
+    "title": "Professional Electric Motor Service",
+    "subtitle": "Care for Your Electric Motor",
+    "description": "Established company with over 9 years of experience in service, repair and rewinding of electric machines. We serve clients across Europe.",
+    "cta": "Order Service",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Professional electric motor and automotive service",
+    "rewinding": {
+      "title": "Motor Rewinding",
+      "desc": "Professional motor rewinding with quality guarantee"
+    },
+    "repair": {
+      "title": "Motor Repair",
+      "desc": "Complete diagnostics and repair of all types of electric motors"
+    },
+    "auto": {
+      "title": "Auto Service",
+      "desc": "Repair of starters, alternators and fans"
+    },
+    "parts": {
+      "title": "Spare Parts",
+      "desc": "Shop with wide range of high-quality components"
+    }
+  },
+  "pricing": {
+    "title": "Service Prices",
+    "subtitle": "Competitive prices for European market",
+    "motor_small": {
+      "title": "Small Motor",
+      "price": "55",
+      "desc": "Up to 10cm diameter",
+      "features": [
+        "Complete diagnostics",
+        "Rewinding",
+        "6 months warranty",
+        "Express option 24-48h"
+      ]
+    },
+    "motor_medium": {
+      "title": "Medium Motor",
+      "price": "110",
+      "desc": "10-20cm diameter",
+      "features": [
+        "Complete diagnostics",
+        "Rewinding",
+        "12 months warranty",
+        "Express option 48-72h"
+      ]
+    },
+    "motor_large": {
+      "title": "Large Motor",
+      "price": "250",
+      "desc": "Over 20cm diameter",
+      "features": [
+        "In-depth diagnostics",
+        "Rewinding with premium materials",
+        "24 months warranty",
+        "Priority service"
+      ]
+    }
+  },
+  "maintenance": {
+    "title": "Maintenance Contracts",
+    "subtitle": "Special monthly plans for European companies",
+    "bronze": {
+      "title": "Bronze",
+      "price": "199",
+      "period": "month",
+      "features": [
+        "2 preventive checks per month",
+        "Basic diagnostics",
+        "10% discount on repairs",
+        "Email support"
+      ]
+    },
+    "silver": {
+      "title": "Silver",
+      "price": "399",
+      "period": "month",
+      "popular": "Popular",
+      "features": [
+        "Monthly preventive maintenance",
+        "Extended diagnostics",
+        "20% discount on repairs",
+        "24/7 phone support",
+        "DHL express delivery"
+      ]
+    },
+    "gold": {
+      "title": "Gold",
+      "price": "699",
+      "period": "month",
+      "features": [
+        "Weekly preventive maintenance",
+        "Complete diagnostics",
+        "30% discount on repairs",
+        "Backup motors during repair",
+        "Personal manager",
+        "Priority express service"
+      ]
+    },
+    "cta": "Choose Plan"
+  },
+  "why": {
+    "title": "Why Choose Us?",
+    "subtitle": "Professionalism and quality since 2015",
+    "experience": {
+      "title": "9 Years Experience",
+      "desc": "Established company with thousands of satisfied clients"
+    },
+    "team": {
+      "title": "Qualified Team",
+      "desc": "9 certified specialists"
+    },
+    "price": {
+      "title": "60-70% Cheaper",
+      "desc": "Than prices in Western Europe"
+    },
+    "shipping": {
+      "title": "Fast Delivery",
+      "desc": "DHL/DPD across Europe in 2-3 days"
+    }
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Contact us today for a free consultation",
+    "button": "Order Now"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Address",
+    "addressText": "Ruse, Gotse Delchev Blvd. 78",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working Hours",
+    "hoursText": "Mon-Fri: 8:00-18:00, Sat: 9:00-14:00"
+  },
+  "footer": {
+    "company": "About Us",
+    "aboutText": "Revis 2015 Ltd is an established company specializing in service and repair of electric motors. We serve clients across Europe with quality guarantee.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "rights": "All rights reserved"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "orderSummary": "Order Summary",
+    "item": "Service",
+    "price": "Price",
+    "total": "Total",
+    "customerInfo": "Contact Information",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company (optional)",
+    "country": "Country",
+    "motorInfo": "Motor Information",
+    "motorType": "Motor type",
+    "motorBrand": "Brand",
+    "motorPower": "Power (kW)",
+    "motorDiameter": "Diameter (cm)",
+    "problemDescription": "Problem description",
+    "shippingMethod": "Shipping Method",
+    "expressShipping": "Express shipping (+€30)",
+    "standardShipping": "Standard shipping (free)",
+    "payNow": "Pay Now",
+    "processing": "Processing..."
+  },
+  "success": {
+    "title": "Order Successful!",
+    "message": "Thank you! We received your order.",
+    "orderNumber": "Order number",
+    "email": "We sent confirmation to",
+    "nextSteps": "Next Steps",
+    "step1": "You will receive an email with shipping instructions",
+    "step2": "Ship the motor to our address via DHL/DPD",
+    "step3": "We will diagnose and notify you",
+    "step4": "After repair, we'll ship the motor back",
+    "backHome": "Back to Home"
+  }
+}

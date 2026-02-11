@@ -1,0 +1,196 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Dienstleistungen",
+    "maintenance": "Verträge",
+    "contact": "Kontakt",
+    "shop": "Shop"
+  },
+  "hero": {
+    "title": "Professioneller Elektromotoren-Service",
+    "subtitle": "Pflege für Ihren Elektromotor",
+    "description": "Etabliertes Unternehmen mit über 9 Jahren Erfahrung im Service, Reparatur und Neuwickeln von elektrischen Maschinen. Wir bedienen Kunden in ganz Europa.",
+    "cta": "Service Bestellen",
+    "learnMore": "Mehr Erfahren"
+  },
+  "services": {
+    "title": "Unsere Dienstleistungen",
+    "subtitle": "Professioneller Elektromotoren- und Kfz-Service",
+    "rewinding": {
+      "title": "Motorenwicklung",
+      "desc": "Professionelles Neuwickeln von Motoren mit Qualitätsgarantie"
+    },
+    "repair": {
+      "title": "Motor Reparatur",
+      "desc": "Komplette Diagnose und Reparatur aller Arten von Elektromotoren"
+    },
+    "auto": {
+      "title": "Kfz-Service",
+      "desc": "Reparatur von Anlassern, Lichtmaschinen und Lüftern"
+    },
+    "parts": {
+      "title": "Ersatzteile",
+      "desc": "Shop mit breitem Sortiment hochwertiger Komponenten"
+    }
+  },
+  "pricing": {
+    "title": "Servicepreise",
+    "subtitle": "Wettbewerbsfähige Preise für den europäischen Markt",
+    "motor_small": {
+      "title": "Kleiner Motor",
+      "price": "55",
+      "desc": "Bis 10cm Durchmesser",
+      "features": [
+        "Komplette Diagnose",
+        "Neuwicklung",
+        "6 Monate Garantie",
+        "Express-Option 24-48h"
+      ]
+    },
+    "motor_medium": {
+      "title": "Mittlerer Motor",
+      "price": "110",
+      "desc": "10-20cm Durchmesser",
+      "features": [
+        "Komplette Diagnose",
+        "Neuwicklung",
+        "12 Monate Garantie",
+        "Express-Option 48-72h"
+      ]
+    },
+    "motor_large": {
+      "title": "Großer Motor",
+      "price": "250",
+      "desc": "Über 20cm Durchmesser",
+      "features": [
+        "Tiefgehende Diagnose",
+        "Neuwicklung mit Premium-Materialien",
+        "24 Monate Garantie",
+        "Prioritäts-Service"
+      ]
+    }
+  },
+  "maintenance": {
+    "title": "Wartungsverträge",
+    "subtitle": "Spezielle Monatspläne für europäische Unternehmen",
+    "bronze": {
+      "title": "Bronze",
+      "price": "199",
+      "period": "Monat",
+      "features": [
+        "2 vorbeugende Prüfungen pro Monat",
+        "Basis-Diagnose",
+        "10% Rabatt auf Reparaturen",
+        "E-Mail-Support"
+      ]
+    },
+    "silver": {
+      "title": "Silver",
+      "price": "399",
+      "period": "Monat",
+      "popular": "Beliebt",
+      "features": [
+        "Monatliche vorbeugende Wartung",
+        "Erweiterte Diagnose",
+        "20% Rabatt auf Reparaturen",
+        "24/7 Telefon-Support",
+        "DHL Express-Lieferung"
+      ]
+    },
+    "gold": {
+      "title": "Gold",
+      "price": "699",
+      "period": "Monat",
+      "features": [
+        "Wöchentliche vorbeugende Wartung",
+        "Komplette Diagnose",
+        "30% Rabatt auf Reparaturen",
+        "Ersatzmotoren während der Reparatur",
+        "Persönlicher Manager",
+        "Prioritäts-Express-Service"
+      ]
+    },
+    "cta": "Plan Wählen"
+  },
+  "why": {
+    "title": "Warum Uns Wählen?",
+    "subtitle": "Professionalität und Qualität seit 2015",
+    "experience": {
+      "title": "9 Jahre Erfahrung",
+      "desc": "Etabliertes Unternehmen mit Tausenden zufriedenen Kunden"
+    },
+    "team": {
+      "title": "Qualifiziertes Team",
+      "desc": "9 zertifizierte Spezialisten"
+    },
+    "price": {
+      "title": "60-70% Günstiger",
+      "desc": "Als Preise in Westeuropa"
+    },
+    "shipping": {
+      "title": "Schnelle Lieferung",
+      "desc": "DHL/DPD in ganz Europa in 2-3 Tagen"
+    }
+  },
+  "cta": {
+    "title": "Bereit Anzufangen?",
+    "subtitle": "Kontaktieren Sie uns heute für eine kostenlose Beratung",
+    "button": "Jetzt Bestellen"
+  },
+  "contact": {
+    "title": "Kontaktieren Sie Uns",
+    "address": "Adresse",
+    "addressText": "Ruse, Gotse Delchev Blvd. 78, Bulgarien",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "hours": "Öffnungszeiten",
+    "hoursText": "Mo-Fr: 8:00-18:00, Sa: 9:00-14:00"
+  },
+  "footer": {
+    "company": "Über Uns",
+    "aboutText": "Revis 2015 GmbH ist ein etabliertes Unternehmen, spezialisiert auf Service und Reparatur von Elektromotoren. Wir bedienen Kunden in ganz Europa mit Qualitätsgarantie.",
+    "quickLinks": "Schnelllinks",
+    "services": "Dienstleistungen",
+    "about": "Über",
+    "contact": "Kontakt",
+    "terms": "AGB",
+    "privacy": "Datenschutz",
+    "rights": "Alle Rechte vorbehalten"
+  },
+  "checkout": {
+    "title": "Zur Kasse",
+    "orderSummary": "Bestellübersicht",
+    "item": "Service",
+    "price": "Preis",
+    "total": "Gesamt",
+    "customerInfo": "Kontaktinformationen",
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "company": "Firma (optional)",
+    "country": "Land",
+    "motorInfo": "Motor-Informationen",
+    "motorType": "Motortyp",
+    "motorBrand": "Marke",
+    "motorPower": "Leistung (kW)",
+    "motorDiameter": "Durchmesser (cm)",
+    "problemDescription": "Problembeschreibung",
+    "shippingMethod": "Versandart",
+    "expressShipping": "Express-Versand (+€30)",
+    "standardShipping": "Standard-Versand (kostenlos)",
+    "payNow": "Jetzt Bezahlen",
+    "processing": "Verarbeitung..."
+  },
+  "success": {
+    "title": "Bestellung Erfolgreich!",
+    "message": "Vielen Dank! Wir haben Ihre Bestellung erhalten.",
+    "orderNumber": "Bestellnummer",
+    "email": "Wir haben eine Bestätigung gesendet an",
+    "nextSteps": "Nächste Schritte",
+    "step1": "Sie erhalten eine E-Mail mit Versandanweisungen",
+    "step2": "Senden Sie den Motor an unsere Adresse per DHL/DPD",
+    "step3": "Wir führen eine Diagnose durch und benachrichtigen Sie",
+    "step4": "Nach der Reparatur senden wir den Motor zurück",
+    "backHome": "Zurück zur Startseite"
+  }
+}
